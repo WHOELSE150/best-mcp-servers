@@ -13,6 +13,8 @@
 
 *Analyze. Design. Build. Debug. Ship.*
 
+![best-mcp-servers](assets/hero.svg)
+
 </div>
 
 ---
